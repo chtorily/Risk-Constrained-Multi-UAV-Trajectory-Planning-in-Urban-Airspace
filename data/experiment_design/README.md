@@ -1,5 +1,7 @@
 # Experiment design
 
+**English** · [简体中文](README.zh-CN.md)
+
 The five task manifests contain **9,510 distinct planning tasks**. Each record identifies a scenario, a primary case and any other cases that reuse that run. Count each task once, even if it appears in several manuscript tables.
 
 ## What runs?

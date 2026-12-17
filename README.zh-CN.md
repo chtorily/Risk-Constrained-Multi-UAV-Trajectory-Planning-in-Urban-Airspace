@@ -8,7 +8,7 @@
 
 仓库提供规划算法、对比方法、风险审计程序和 **9,510 个固定的规划任务**。每个任务定义了一组求解输入。运行后，可以用[历史结果指纹](data/fingerprints/historical_fingerprints.csv)逐项核对新结果。
 
-[实验设计](data/experiment_design/README.md) · [论文表格索引](docs/manuscript_mapping.md) · [复现指南](docs/reproducibility.md) · [数据来源](docs/data_provenance.md)
+[实验设计](data/experiment_design/README.zh-CN.md) · [论文表格索引](docs/manuscript_mapping.md) · [复现指南](docs/reproducibility.md) · [数据来源](docs/data_provenance.md)
 
 ## 从环境检查开始
 
