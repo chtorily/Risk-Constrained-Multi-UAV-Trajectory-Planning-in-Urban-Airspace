@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "certificate_id": "r2-physical-cdf-risk-discrete-v1",
+  "created_at_utc": "2026-10-14T02:28:01.368480+00:00",
+  "implementation_id": "direct-erf-erfc-v1",
+  "error_bound_kind": "finite_discrete_domain_forward_bound",
+  "reference_method": "exact rational physical CDF enclosure; mpmath aggregation at 100 digits",
+  "reference_precision_digits": 100,
+  "parameter_domain": "Zero-origin integer-meter cubic voxels; mean phases 0 and 0.5; per-axis standard deviations listed in domain; support radius <= 8 sigma",
+  "comparison_count": 1454,
+  "max_abs_voxel_mass_error": 6.919638342652802e-16,
+  "risk_aggregation_validated": true,
+  "maximum_prior_agents": 120,
+  "maximum_candidate_support_terms": 20000,
+  "recurrence_rounding_error_per_agent": 7.105427357601003e-15,
+  "candidate_sum_rounding_error_per_term": 1.776356839400251e-15,
+  "max_abs_recurrence_state_error_observed": 2.6545992745804853e-15,
+  "max_abs_candidate_sum_error_observed": 6.346107857440395e-17,
+  "max_abs_bruteforce_error_observed": 2.731066576162506e-16,
+  "max_abs_online_offline_error_observed": 0.0,
+  "domain": {
+    "voxel_sizes_m": [
+      20.0
+    ],
+    "stddevs_m": [
+      3.0,
+      5.0,
+      10.0,
+      20.0
+    ],
+    "mean_cell_fractions": [
+      0.0,
+      0.5
+    ],
+    "maximum_support_radius_sigma": 8.0,
+    "maximum_support_terms": 20000
+  },
+  "physical_domain_records": [
+    {
+      "voxel_size_m": 20.0,
+      "stddev_m": 3.0,
+      "phases": [
+        0.0,
+        0.5
+      ],
+      "axis_cases": 14,
+      "max_physical_axis_error_bound": 5.265338001940033e-18,
+      "max_standardized_input_function_error_bound": 5.721944309160877e-18,
+      "max_normalization_probability_error_bound": 4.566063072208433e-19,
+      "max_reference_interval_width": 1.7886531130527143e-33,
+      "three_axis_forward_error_bound": 2.3784061893085146e-16,
+      "previous_allowance": 8.881784197001252e-16,
+      "previous_allowance_covers_proven_bound": true,
+      "worst_axis": {
+        "mean_fraction": 0.5,
+        "offset": 0,
+        "lower_z": -3.3333333333333335,
+        "upper_z": 3.3333333333333335,
+        "computed_mass": 0.9991418793336063
+      },
+      "computed_axis_masses": [
+        7.406412771907095e-41,
+        1.3083924686053005e-11,
+        0.4999999999869161,
+        0.4999999999869161,
+        1.3083924686053005e-11,
+        7.406412771907095e-41,
+        2.753624118606332e-89,
+        1.1450742312621689e-62,
+        7.619853024160595e-24,
+        0.0004290603331968374,
+        0.9991418793336063,
+        0.0004290603331968374,
+        7.619853024160595e-24,
+        1.1450742312621689e-62
+      ]
+    },
+    {
+      "voxel_size_m": 20.0,
+      "stddev_m": 5.0,
+      "phases": [
+        0.0,
+        0.5
+      ],
+      "axis_cases": 14,
+      "max_physical_axis_error_bound": 1.0825234984083772e-16,
+      "max_standardized_input_function_error_bound": 1.0825234984083772e-16,
+      "max_normalization_probability_error_bound": 1.7886531130527143e-33,
+      "max_reference_interval_width": 1.7886531130527143e-33,
+      "three_axis_forward_error_bound": 5.468016544475446e-16,
+      "previous_allowance": 8.881784197001252e-16,
+      "previous_allowance_covers_proven_bound": true,
+      "worst_axis": {
+        "mean_fraction": 0.5,
+        "offset": 0,
+        "lower_z": -2.0,
+        "upper_z": 2.0,
+        "computed_mass": 0.9544997361036417
+      },
+      "computed_axis_masses": [
+        6.220960574271819e-16,
+        3.167124183249787e-05,
+        0.4999683287581669,
+        0.4999683287581669,
+        3.167124183249787e-05,
+        6.220960574271819e-16,
+        1.776482112077702e-33,
+        7.619853024160595e-24,
+        9.86587645037694e-10,
+        0.02275013096159157,
+        0.9544997361036417,
+        0.02275013096159157,
+        9.86587645037694e-10,
+        7.619853024160595e-24
+      ]
+    },
+    {
+      "voxel_size_m": 20.0,
+      "stddev_m": 10.0,
+      "phases": [
+        0.0,
+        0.5
+      ],
+      "axis_cases": 22,
+      "max_physical_axis_error_bound": 1.5663974311341623e-16,
+      "max_standardized_input_function_error_bound": 1.5663974311341623e-16,
+      "max_normalization_probability_error_bound": 7.172125455681642e-46,
+      "max_reference_interval_width": 7.172125455681642e-46,
+      "three_axis_forward_error_bound": 6.919638342652801e-16,
+      "previous_allowance": 8.881784197001252e-16,
+      "previous_allowance_covers_proven_bound": true,
+      "worst_axis": {
+        "mean_fraction": 0.5,
+        "offset": 0,
+        "lower_z": -1.0,
+        "upper_z": 1.0,
+        "computed_mass": 0.6826894921370857
+      },
+      "computed_axis_masses": [
+        6.220960498073289e-16,
+        9.865870229416443e-10,
+        3.167025524547493e-05,
+        0.022718460706346096,
+        0.4772498680518208,
+        0.4772498680518208,
+        0.022718460706346096,
+        3.167025524547493e-05,
+        9.865870229416443e-10,
+        6.220960498073289e-16,
+        7.619853022384113e-24,
+        1.1285884040431827e-19,
+        1.2798124310269944e-12,
+        2.866502920666507e-07,
+        0.0013496113800582166,
+        0.15730535589982697,
+        0.6826894921370857,
+        0.15730535589982697,
+        0.0013496113800582166,
+        2.866502920666507e-07,
+        1.2798124310269944e-12,
+        1.1285884040431827e-19
+      ]
+    },
+    {
+      "voxel_size_m": 20.0,
+      "stddev_m": 20.0,
+      "phases": [
+        0.0,
+        0.5
+      ],
+      "axis_cases": 38,
+      "max_physical_axis_error_bound": 8.188474591111706e-17,
+      "max_standardized_input_function_error_bound": 8.188474591111706e-17,
+      "max_normalization_probability_error_bound": 5.562218927960162e-46,
+      "max_reference_interval_width": 5.562218927960162e-46,
+      "three_axis_forward_error_bound": 4.676988426583826e-16,
+      "previous_allowance": 8.881784197001252e-16,
+      "previous_allowance_covers_proven_bound": true,
+      "worst_axis": {
+        "mean_fraction": 0.5,
+        "offset": 0,
+        "lower_z": -0.5,
+        "upper_z": 0.5,
+        "computed_mass": 0.3829249225480261
+      },
+      "computed_axis_masses": [
+        6.219831985865866e-16,
+        1.2791904478284077e-12,
+        9.853078324938158e-10,
+        2.8566498423415686e-07,
+        3.1384590261240774e-05,
+        0.001318226789796976,
+        0.02140023391654912,
+        0.13590512198327787,
+        0.3413447460685429,
+        0.3413447460685429,
+        0.13590512198327787,
+        0.02140023391654912,
+        0.001318226789796976,
+        3.1384590261240774e-05,
+        2.8566498423415686e-07,
+        9.853078324938158e-10,
+        1.2791904478284077e-12,
+        6.219831985865866e-16,
+        1.1285122074236006e-19,
+        9.478485370695818e-18,
+        3.1899437194286996e-14,
+        4.0128096921862136e-11,
+        1.8949402460049146e-08,
+        3.378683562264174e-06,
+        0.00022923140591079495,
+        0.005977036246740614,
+        0.06059753594308195,
+        0.24173033745712885,
+        0.3829249225480261,
+        0.24173033745712885,
+        0.06059753594308195,
+        0.005977036246740614,
+        0.00022923140591079495,
+        3.378683562264174e-06,
+        1.8949402460049146e-08,
+        4.0128096921862136e-11,
+        3.1899437194286996e-14,
+        9.478485370695818e-18
+      ]
+    }
+  ],
+  "runtime": {
+    "python": "3.12.14",
+    "platform": "x86_64",
+    "mpmath": "1.3.0",
+    "elapsed_s": 4.148460799995519
+  },
+  "limitations": [
+    "Certificate covers only the declared discrete parameter domain and validated math operations.",
+    "Zero-origin cubic voxel geometry and half-grid phase preconditions are verified per scenario input.",
+    "Numerical error enclosure is a mathematical property and does not constitute operational airworthiness certification."
+  ]
+}

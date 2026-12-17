@@ -1,0 +1,6 @@
+# Reference tested environment pins verified on Python 3.11+ (Windows/Linux); requires-python >= 3.11.
+numpy==2.4.5
+scipy==1.17.1
+psutil==7.2.2
+mpmath==1.3.0
+pytest==9.0.3

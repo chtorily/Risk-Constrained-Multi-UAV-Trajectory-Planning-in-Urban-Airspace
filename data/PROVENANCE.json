@@ -1,0 +1,83 @@
+{
+  "data/shenzhen_corrected/derived_voxel_maps/shenzhen_futian_density_normalized_n010_grid_20m_300m.json": {
+    "archived_sha256": "c844f341148f151dc0da168be163d592d5b4f3661f778afa8b72847ee7bce21f",
+    "package_sha256": "c844f341148f151dc0da168be163d592d5b4f3661f778afa8b72847ee7bce21f",
+    "physical_path": "data/maps/futian_density_normalized_n010_20m_300m.json"
+  },
+  "inputs/maps/shenzhen_futian_operating_envelope_n010_3perkm2_grid_20m_300m.json": {
+    "archived_sha256": "248207bd5ec4417c92a57afe2f7c19ce393eee41e2903e99f1968fd7816db888",
+    "package_sha256": "248207bd5ec4417c92a57afe2f7c19ce393eee41e2903e99f1968fd7816db888",
+    "physical_path": "data/maps/futian_operating_envelope_n010_3perkm2_20m_300m.json"
+  },
+  "inputs/maps/shenzhen_futian_operating_envelope_n020_3perkm2_grid_20m_300m.json": {
+    "archived_sha256": "2ef03a274b92c22c4fde43d62669dc99afbe32ff9663c7def933e21dadc90fc3",
+    "package_sha256": "2ef03a274b92c22c4fde43d62669dc99afbe32ff9663c7def933e21dadc90fc3",
+    "physical_path": "data/maps/futian_operating_envelope_n020_3perkm2_20m_300m.json"
+  },
+  "inputs/maps/shenzhen_futian_operating_envelope_n030_3perkm2_grid_20m_300m.json": {
+    "archived_sha256": "db8de0a9865b899eb9120554bbcf5c3f20c3607cb9b2f41b2f746b9230ea04a7",
+    "package_sha256": "db8de0a9865b899eb9120554bbcf5c3f20c3607cb9b2f41b2f746b9230ea04a7",
+    "physical_path": "data/maps/futian_operating_envelope_n030_3perkm2_20m_300m.json"
+  },
+  "inputs/maps/shenzhen_futian_operating_envelope_n040_3perkm2_grid_20m_300m.json": {
+    "archived_sha256": "aa48382b75b013d197179b7c057651c0460aedd1132be0fa7c6a327e8a21616b",
+    "package_sha256": "aa48382b75b013d197179b7c057651c0460aedd1132be0fa7c6a327e8a21616b",
+    "physical_path": "data/maps/futian_operating_envelope_n040_3perkm2_20m_300m.json"
+  },
+  "inputs/maps/shenzhen_futian_operating_envelope_n050_3perkm2_grid_20m_300m.json": {
+    "archived_sha256": "850c20e7d5ff550069c92144277a17ab2b9b4017f80042083a7dcff86ac705e3",
+    "package_sha256": "850c20e7d5ff550069c92144277a17ab2b9b4017f80042083a7dcff86ac705e3",
+    "physical_path": "data/maps/futian_operating_envelope_n050_3perkm2_20m_300m.json"
+  },
+  "inputs/maps/shenzhen_futian_operating_envelope_n100_3perkm2_grid_20m_300m.json": {
+    "archived_sha256": "0df0fd2eef75d3819f97fac792bf1847d8324a1f791f2ec4d7ba04d22b040ee3",
+    "package_sha256": "0df0fd2eef75d3819f97fac792bf1847d8324a1f791f2ec4d7ba04d22b040ee3",
+    "physical_path": "data/maps/futian_operating_envelope_n100_3perkm2_20m_300m.json"
+  },
+  "inputs/scenarios/large_holdout_120.json": {
+    "archived_sha256": "db03327e23bc1415229a7aa706191000b22db14f3fa7d85fa2f56d7803f44860",
+    "package_sha256": "db03327e23bc1415229a7aa706191000b22db14f3fa7d85fa2f56d7803f44860",
+    "physical_path": "data/scenarios/holdout_large_120.json"
+  },
+  "inputs/scenarios/n010_master_scenarios_3d_z5_8.json": {
+    "archived_sha256": "443f94d9085652e13981112d5e5485a387b93813249c04dc3300501b515067d7",
+    "package_sha256": "ee5163c2a0b2b305b2ec0ce08148d3b84c8a72412b899e4582f6a47c7e749f35",
+    "physical_path": "data/scenarios/n010_master_3d_z5_8.json"
+  },
+  "inputs/scenarios/n020_master_scenarios_3d_z5_8.json": {
+    "archived_sha256": "d9620bb41d8a00259737eff4330023ebadd59d1cd2a1346f014772752c139955",
+    "package_sha256": "6409c6c4d00bd49ebd43ab4aebe329b0a17e00a66cfb21e39eacc205fe775954",
+    "physical_path": "data/scenarios/n020_master_3d_z5_8.json"
+  },
+  "inputs/scenarios/n030_master_scenarios_3d_z5_8.json": {
+    "archived_sha256": "e8d79b06f318a1e1486cffec48adc9f2476b3ec375b117b998cda31e857ca41a",
+    "package_sha256": "95e5c555a62298a3c7828f7121582524fdfb6c08da99e59f273a3cd1fdc74015",
+    "physical_path": "data/scenarios/n030_master_3d_z5_8.json"
+  },
+  "inputs/scenarios/n040_master_scenarios_3d_z5_8.json": {
+    "archived_sha256": "3e9ea9e81e0c60e0190550899b6dad563360097e366ed9e676e388460bead05d",
+    "package_sha256": "f20ee3dc26e607112295c7eecb5f2363054c453fe77fca47a8111a2a7820326e",
+    "physical_path": "data/scenarios/n040_master_3d_z5_8.json"
+  },
+  "inputs/scenarios/n050_master_scenarios_3d_z5_8.json": {
+    "archived_sha256": "215a70104dc1f105f4a551e9cadf0e78b218cdfffff35737e28972c1c089a3af",
+    "package_sha256": "0ec7c5b47fc3192b4f714e7123962ba9539c0a3d627bcb01980a0595f3332f61",
+    "physical_path": "data/scenarios/n050_master_3d_z5_8.json"
+  },
+  "inputs/scenarios/n100_master_scenarios_3d_z5_8.json": {
+    "archived_sha256": "7e8fae8041c4d72c9f6598e9b22f296074a1fb7065de27c0682fbf69643c57ae",
+    "package_sha256": "2858230d404df037a7cd388a28120fd31ad1d4b2c207258d53fcafeb7f6d1909",
+    "physical_path": "data/scenarios/n100_master_3d_z5_8.json"
+  },
+  "inputs/scenarios/small_holdout_120.json": {
+    "archived_sha256": "4763e9a2e4347d597c05080a9c8f9fb17f82d382a5e90ed153cd2eb3c5f6850b",
+    "package_sha256": "4763e9a2e4347d597c05080a9c8f9fb17f82d382a5e90ed153cd2eb3c5f6850b",
+    "physical_path": "data/scenarios/holdout_small_120.json"
+  },
+  "inputs/validation/round2_certificate.json": {
+    "archived_sha256": "57ca44c96b4da2a7d285df8177025eef2aaaddbb1dc7c7806c3dbcbb1b0870cd",
+    "package_sha256": "57ca44c96b4da2a7d285df8177025eef2aaaddbb1dc7c7806c3dbcbb1b0870cd",
+    "physical_path": "data/validation/numerical_error_certificate.json"
+  },
+  "provenance_note": "Only recorded digests and derived binary grids are included for map provenance. Raw GIS sources and transformation records are excluded."
+}

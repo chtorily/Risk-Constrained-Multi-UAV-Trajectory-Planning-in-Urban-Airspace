@@ -1,0 +1,6 @@
+"""Define fixed scientific parameters for the published benchmark."""
+
+POLICY_EXPERIMENT_SEED = 2026101306
+HETEROGENEOUS_SIGMA_SEED_OFFSET = 410
+VERTICAL_BAND = (5, 8)
+DEFAULT_FLEET_RISK_BUDGET = 0.02
